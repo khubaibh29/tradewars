@@ -3,3 +3,6 @@ dist
 .env
 .env.scripts
 credentials.csv
+
+# Supabase CLI local state
+supabase/.temp
